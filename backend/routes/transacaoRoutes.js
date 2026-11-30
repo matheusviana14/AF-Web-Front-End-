@@ -1,3 +1,5 @@
+// Arquivo para direcionar o tráfego
+
 const router = require('express').Router();
 const ctrl = require('../controllers/transacaoController');
 
